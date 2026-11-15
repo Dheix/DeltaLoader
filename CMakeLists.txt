@@ -40,3 +40,5 @@ endif()
 
 # Add each mod as: sw_add_mod(my_mod path/to/mod.cpp [more_sources.cpp ...])
 sw_add_mod(delta_example src/example_mod.cpp)
+sw_add_mod(uniform_test src/uniform_test.cpp)
+# sw_add_mod(opal_shader src/opal_shader.cpp)
