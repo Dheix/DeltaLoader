@@ -70,7 +70,9 @@ Players: see [Shader settings and clouds](https://deltav-modding.github.io/Delta
 
 The DLLs are in `build-mod\Release`.
 
-Add a `.cpp` file with `#include "sw/mod.hpp"`, `SW_MOD("your_mod")`, `sw_mod_start()` and `sw_mod_stop()`, then register it
+## Add a mod
+
+Add a `.cpp` file with `#include "sw/core/mod.hpp"`, `SW_MOD("your_mod")`, `sw_mod_start()` and `sw_mod_stop()`, then register it
 in `CMakeLists.txt`:
 
 Add a `.cpp` file with `#include "sw/core/mod.hpp"`, `SW_MOD("your_mod")`, `sw_mod_start()` and `sw_mod_stop()`, then register it
